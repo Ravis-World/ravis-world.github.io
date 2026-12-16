@@ -1,6 +1,38 @@
 // Array of your real items and image files representing each design.
 const items = [
     {
+        id: "item-hacknet-1",
+        title: "Bad Apple in Hacknet Terminal",
+        game: "Hacknet",
+        desc: "It's Bad Apple but played on a Hacknet Terminal. Images look squashed because of technical reasons.",
+        link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3853223368",
+        img: "https://images.steamusercontent.com/ugc/13678445231382963416/C1CE23D328AAC88533CD511FB3ACD66B0AF08807/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+    },
+    {
+        id: "item-hacknet-2",
+        title: "(Pathfinder) Barney Error",
+        game: "Hacknet",
+        desc: "A Hacknet Pathfinder extension with two endings: the Wait Ending and the True Ending. This is a direct sequel to AutumnRivers' Planned Obsolescence.",
+        link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3848494230",
+        img: "https://images.steamusercontent.com/ugc/11444245942098559059/936269E3A1ABF964307AD5E8B2BF9DD056025CCC/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+    },
+    {
+        id: "item-adofai-8",
+        title: "CS4W - Subjugator",
+        game: "A Dance of Fire and Ice",
+        desc: "A continuation of Collapse by CS4W.",
+        link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3821847654",
+        img: "https://images.steamusercontent.com/ugc/17788657375618178791/7BAB4924F21139AC91969DC804246F0CB0E8C8FC/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+    },
+    {
+        id: "item-adofai-9",
+        title: "Saiph - Vesta",
+        game: "A Dance of Fire and Ice",
+        desc: "Level Tile icons created by Aranagraphics - Flaticon: https://www.flaticon.com/free-icons/vesta",
+        link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3746491045",
+        img: "https://images.steamusercontent.com/ugc/17863304895989103254/CB42341E5BA917A0CB9EE63B562D5541A54ABD25/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+    },
+    {
         id: "item-adofai-1",
         title: "Hyphen - ^/7(L|?[_(L+#+&|^(o)",
         game: "A Dance of Fire and Ice",
@@ -14,7 +46,7 @@ const items = [
         game: "A Dance of Fire and Ice",
         desc: `Image of Space by Hans from Pixabay: https://pixabay.com/users/hans-2/?utm_source=link-attribution&utm_medium=referral&utm_campaign=image&utm_content=1655503\n\nWitches Hat Icon by jemastock on Magnific: https://www.magnific.com/free-vector/halloween-witch-hat-isolated-illustration_88414595.htm#fromView=keyword&page=1&position=0&uuid=a6f1fa2d-a6e4-48b3-9a15-1fe041a8531f&query=Witch+hat+png`,
         link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3742029341",
-        img: "https://images.steamusercontent.com/ugc/14605721005713364077/4AA3204AC57A7AAC6C4789729A163CE531FB2F5D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+        img: "https://images.steamusercontent.com/ugc/17400171106227676904/C2EDBDD9AC58D7342914ABC6939B32CD4BEF7290/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
     },
     {
         id: "item-adofai-3",
@@ -30,7 +62,7 @@ const items = [
         game: "A Dance of Fire and Ice",
         desc: `Blue Flower Image by gstudioimagen on Freepik: https://www.freepik.com/free-vector/flower-cute-illustration_145244016.htm`,
         link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3745317565",
-        img: "https://images.steamusercontent.com/ugc/12655133960742327800/04088BE7C318591F7D22D9B8CDA074B48344CC5A/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+        img: "https://images.steamusercontent.com/ugc/10076246629709205078/11E4EEB6CEF3DED20857BBF627D221966113C826/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
     },
     {
         id: "item-adofai-5",
@@ -38,7 +70,7 @@ const items = [
         game: "A Dance of Fire and Ice",
         desc: `Glitched Screen Image by Techfiesta - Own work, CC BY-SA 4.0, https://commons.wikimedia.org/w/index.php?curid=66388215\nRoad Video by Kmeel.com from Pixabay: https://pixabay.com/users/kmeel_com-5075826/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=80398\nBlack To White Video by Christian Bodhi from Pixabay: https://pixabay.com/users/christianbodhi-9869182/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=187666\nTunnel Video by Adis Resic from Pixabay: https://pixabay.com/users/adisresic-9188734/?utm_source=link-attribution&utm_medium=referral&utm_campaign=video&utm_content=227152\nEntire Video strung together by me\nLevel Tile icons created by Freepik - Flaticon: https://www.flaticon.com/free-icons/values`,
         link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3745323899",
-        img: "https://images.steamusercontent.com/ugc/11547719491396603532/B50B1AC86CA5582A312E6AEECEBFF67EF3C94D8F/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+        img: "https://images.steamusercontent.com/ugc/17551464723353895291/A7E9356C2874B3DED25FBB9C12A1D1BB39F7E39D/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
     },
     {
         id: "item-adofai-6",
@@ -54,7 +86,7 @@ const items = [
         game: "A Dance of Fire and Ice",
         desc: `Level Tile icons created by Freepik - Flaticon: https://www.flaticon.com/free-icons/planet`,
         link: "https://steamcommunity.com/sharedfiles/filedetails/?id=3745330393",
-        img: "https://images.steamusercontent.com/ugc/12882458856226622362/558FA655CAB26A9FD7D8423448230AAB1271C466/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
+        img: "https://images.steamusercontent.com/ugc/13746799967524910362/1D2965BCEAB060061AE582A87FDAB6BC8C71385A/?imw=200&imh=200&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true"
     },
     {
         id: "item-plague-1",
